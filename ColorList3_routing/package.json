@@ -10,7 +10,7 @@
     "react-dom": "^18.2.0",
     "react-icons": "^4.6.0",
     "react-router": "^8.5.1",
-    "react-router-dom": "^6.30.6",
+    "react-router-dom": "^7.18.7",
     "web-vitals": "^2.1.4"
   },
   "scripts": {
